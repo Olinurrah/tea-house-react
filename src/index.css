@@ -1,0 +1,63 @@
+
+@import "tailwindcss";
+
+@plugin "daisyui";
+
+/* .container{
+    background: #000;
+} */
+
+@media (width >= 48rem) { 
+    #gridContainer{
+    display: grid;
+    grid-template-columns: 250px 250px ;
+    grid-template-rows:    200px 200px ;
+   ;
+
+    grid-template-areas: "A C "
+                         "B C "
+                         "B D";
+ }
+ .A{
+    grid-area: A;
+   
+ }
+ .B{
+    grid-area: B;
+   
+ }
+ .C{
+    grid-area: C;
+   
+ }
+ .D{
+    grid-area: D;
+     
+ }
+ }
+ /* #gridContainer{
+    display: grid;
+    grid-template-columns: 250px 250px ;
+    grid-template-rows:    200px 200px ;
+   ;
+
+    grid-template-areas: "A C "
+                         "B C "
+                         "B D";
+ }
+ .A{
+    grid-area: A;
+   
+ }
+ .B{
+    grid-area: B;
+   
+ }
+ .C{
+    grid-area: C;
+   
+ }
+ .D{
+    grid-area: D;
+     
+ } */
